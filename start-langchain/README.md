@@ -1,4 +1,17 @@
-# start-langchain
+# LangChain
+
+## Document Loading
+- [1.DocumentLoader.ipynb](1.DocumentLoader.ipynb)
+  - Loading PDFs with `PyPDFLoader`
+  - Loading web pages with `WebBaseLoader`
+  - Loading Wikipedia articles with `WikipediaLoader`
+
+## Text Splitting
+- [2.TextSplitter.ipynb](2.TextSplitter.ipynb)
+  - Splitting PDF text into chunks with `RecursiveCharacterTextSplitter`
+  - Splitting HTML from a URL by headers and enforcing a chunk size
+
+## Setup
 
 This project uses Python 3.14, managed with uv.
 
