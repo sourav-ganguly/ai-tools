@@ -41,6 +41,16 @@ Split loaded documents and data into smaller chunks:
 - **HTML from a URL** — split a web page by `h1`–`h4` headers with `HTMLHeaderTextSplitter`, then further split long sections with `RecursiveCharacterTextSplitter` (chunk size 500, overlap 50).
 - **JSON** — fetch the LangChain OpenAPI spec from `https://api.smith.langchain.com/openapi.json` and split it with `RecursiveJsonSplitter` (max chunk size 300). `create_documents` returns the chunks as LangChain `Document` objects, and the first 3 are printed in a loop.
 
+### `3.Embedding.ipynb`
+
+Convert text into a vector embedding:
+
+- Load environment variables with `load_dotenv`.
+- Expose `OPENAI_API_KEY` in the environment.
+- Create `OpenAIEmbeddings` with the `text-embedding-3-large` model.
+- Embed a sample query with `embed_query`.
+- Create a Chroma vector store from documents with `Chroma.from_documents`.
+
 ## CLI
 
 `start-langchain` displays text from a `.txt` file, a `.pdf` file, or an HTTP(S) URL:
